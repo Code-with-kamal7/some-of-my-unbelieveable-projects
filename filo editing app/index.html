@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Capro editor UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">Capro editor</div>
+
+  <div class="header-bar">
+    <h2>Capro editor</h2>
+    <div class="active">🔍 ⚙️</div>
+  </div>
+  <div class="tabs">
+  <div class="tab-buttons" id="hey">
+    <button class="tab active" onclick="alert('Smooth Slomo')" onclick="switchTab(this)">Smooth Slomo</button>
+    <button class="tab" onclick="alert('Cutout Photo Dump')" onclick="switchTab(this)">Cutout Photo Dump</button>
+    <button class="tab" onclick="alert('Birthday Edits')" onclick="switchTab(this)">Birthday Edits</button>
+    <div class="tab-indicator" id="Tab Indicator"></div>
+  </div>
+  </div>
+  <div class="card-grid">
+    <div class="card">
+      <h4>Photo Cutout Video Mix</h4>
+      <p>✂️ Cutout Photo Dump</p>
+    </div>
+    <div class="card">
+      <h4>Amazing Giant Effect Intro</h4>
+      <p>🅰 Text Masking Intro</p>
+    </div>
+    <div class="card">
+      <h4>AI Smooth Slow Motion</h4>
+      <p>🤖 AI</p>
+    </div>
+    <div class="card">
+      <h4>Green Screen Editing Trick</h4>
+      <p>🟩 Green Screen Editing</p>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <div>🏠<br>Home</div>
+    <div>📑<br>Templates</div>
+
+    <div class="plus-wrapper">
+      <div class="plus-button" onclick="openModal()">+</div>
+    </div>
+
+    <div>📁<br>Projects</div>
+    <div>👤<br>Me</div>
+  </div>
+
+  <!-- Modal for Create New -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Create New</h3>
+        <span class="close-btn" onclick="closeModal()">✕</span>
+      </div>
+      <ul class="modal-options">
+        <li onclick="alert('📹 New Project')"> 📹New Project</li>
+        <li onclick="alert('⚡ Create a Short/Reel')"> ⚡Create a Short/Reel <span class="beta">Beta</span></li>
+        <li onclick="alert('⬆Import Media')"> ⬆Import Media </li>
+        <li onclick="alert('🖼Start from Template')"> 🖼Start from Template</li>
+        <li onclick="alert('📡Go live')">📡Go live </li>
+        <li onclick="alert('✏️Create Text Post')">✏️Create Text Post</li>
+        <li onclick="alert('🕒Add to Story')">🕒Add to Story</li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  </script>
+</body>
+</html>
